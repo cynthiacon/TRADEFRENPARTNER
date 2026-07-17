@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TradeFren Partner — Earn up to 55% Revenue Share. Forever.</title>
+<meta name="description" content="Become a TradeFren affiliate partner. Earn up to 55% recurring revenue share on every subscriber you refer — for as long as they stay subscribed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B0E11;
+  --panel:#12161C;
+  --panel-2:#171C23;
+  --line:rgba(242,239,232,.10);
+  --line-strong:rgba(242,239,232,.18);
+  --ivory:#F2EFE8;
+  --muted:#9AA0A8;
+  --brass:#C9A557;
+  --brass-soft:rgba(201,165,87,.14);
+  --green:#4FBF8B;
+  --radius:14px;
+  --max:1120px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink);
+  color:var(--ivory);
+  font-family:'Outfit',sans-serif;
+  font-weight:300;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--brass);color:var(--ink)}
+h1,h2,h3{font-weight:400;line-height:1.12}
+em{font-family:'Fraunces',serif;font-style:italic;font-weight:400;color:var(--brass)}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:104px 0}
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--brass);margin-bottom:20px;display:block;
+}
+.section-title{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.01em;margin-bottom:16px}
+.section-sub{color:var(--muted);max-width:560px;font-size:17px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+
+/* NAV */
+nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(11,14,17,.82);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:.14em;font-size:15px}
+.logo span{color:var(--brass)}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-size:14px;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--ivory)}
+.btn{
+  display:inline-block;padding:13px 28px;border-radius:999px;
+  font-size:14px;font-weight:500;letter-spacing:.02em;
+  transition:transform .2s,box-shadow .2s,background .2s;border:none;
+}
+.btn-brass{background:var(--brass);color:var(--ink)}
+.btn-brass:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,165,87,.28)}
+.btn-ghost{border:1px solid var(--line-strong);color:var(--ivory);background:transparent}
+.btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+.btn-nav{padding:10px 22px}
+
+/* HERO */
+.hero{padding:110px 0 90px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 420px at 78% 18%,rgba(201,165,87,.10),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;position:relative}
+.hero h1{font-size:clamp(40px,6vw,68px);letter-spacing:-.02em;margin-bottom:24px}
+.hero p.lead{color:var(--muted);font-size:19px;max-width:520px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:52px}
+.hero-stats{display:flex;gap:0;border-top:1px solid var(--line)}
+.hero-stat{padding:22px 32px 0 0;margin-right:32px;border-right:1px solid var(--line)}
+.hero-stat:last-child{border-right:none;margin-right:0}
+.hero-stat .num{font-family:'Fraunces',serif;font-size:30px;color:var(--ivory)}
+.hero-stat .num b{color:var(--brass);font-weight:400}
+.hero-stat .lbl{font-size:13px;color:var(--muted);margin-top:2px}
+
+/* Hero card — the 55% ledger */
+.ledger{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:36px;position:relative;
+}
+.ledger .tag{
+  font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);
+}
+.ledger .big{
+  font-family:'Fraunces',serif;font-style:italic;font-size:clamp(72px,9vw,112px);
+  color:var(--brass);line-height:1;margin:10px 0 4px;
+}
+.ledger .forever{
+  font-family:'Fraunces',serif;font-style:italic;font-size:24px;color:var(--ivory);
+  margin-bottom:28px;
+}
+.ledger-rows{border-top:1px solid var(--line)}
+.ledger-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;
+}
+.ledger-row .k{color:var(--muted)}
+.ledger-row .v{font-family:'IBM Plex Mono',monospace;color:var(--ivory)}
+.ledger-row .v.gold{color:var(--brass)}
+
+/* TIERS */
+.tiers{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.tier{
+  background:var(--ink);border:1px solid var(--line);border-radius:var(--radius);
+  padding:36px 32px;display:flex;flex-direction:column;gap:0;
+  transition:border-color .25s,transform .25s;position:relative;
+}
+.tier:hover{border-color:var(--line-strong);transform:translateY(-4px)}
+.tier.featured{border-color:var(--brass)}
+.tier.featured::after{
+  content:"HIGHEST TIER";position:absolute;top:-11px;left:32px;
+  background:var(--brass);color:var(--ink);font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.18em;padding:4px 12px;border-radius:999px;font-weight:600;
+}
+.tier .t-name{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.tier .t-rate{font-family:'Fraunces',serif;font-size:56px;margin:14px 0 2px}
+.tier.featured .t-rate{color:var(--brass);font-style:italic}
+.tier .t-cond{font-size:14px;color:var(--muted);padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.tier ul{list-style:none;display:flex;flex-direction:column;gap:12px;font-size:14px}
+.tier li{display:flex;gap:10px;color:var(--muted)}
+.tier li::before{content:"◈";color:var(--brass);font-size:12px;line-height:1.7}
+.tier-note{margin-top:28px;color:var(--muted);font-size:14px}
+.tier-note em{font-size:15px}
+
+/* CALCULATOR */
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:56px}
+.calc-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:40px}
+.calc-field{margin-bottom:34px}
+.calc-field label{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:14px}
+.calc-field label .val{font-family:'IBM Plex Mono',monospace;color:var(--ivory)}
+input[type=range]{
+  width:100%;appearance:none;-webkit-appearance:none;height:3px;border-radius:2px;
+  background:linear-gradient(to right,var(--brass) var(--fill,50%),rgba(242,239,232,.15) var(--fill,50%));
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:20px;height:20px;border-radius:50%;
+  background:var(--brass);border:3px solid var(--ink);box-shadow:0 0 0 1px var(--brass);
+  cursor:grab;
+}
+input[type=range]::-moz-range-thumb{
+  width:14px;height:14px;border-radius:50%;background:var(--brass);
+  border:3px solid var(--ink);box-shadow:0 0 0 1px var(--brass);cursor:grab;
+}
+.calc-out{border-top:1px solid var(--line);padding-top:28px}
+.calc-out .lbl{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.calc-out .amount{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(44px,5vw,60px);color:var(--brass);line-height:1.15}
+.calc-out .per{color:var(--muted);font-size:15px}
+.calc-copy p{color:var(--muted);margin-bottom:20px;font-size:16px}
+.calc-copy p b{color:var(--ivory);font-weight:500}
+
+/* HOW IT WORKS */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.step{border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;background:var(--panel)}
+.step .glyph{font-size:22px;color:var(--brass);margin-bottom:20px;display:block}
+.step h3{font-size:20px;margin-bottom:12px}
+.step p{color:var(--muted);font-size:15px}
+.step .s-num{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);
+  letter-spacing:.2em;display:block;margin-bottom:24px;
+}
+
+/* BENEFITS */
+.benefits{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.benefit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:56px}
+.benefit{background:var(--panel);padding:40px}
+.benefit h3{font-size:18px;margin-bottom:10px;display:flex;gap:12px;align-items:baseline}
+.benefit h3 span{color:var(--brass);font-size:15px}
+.benefit p{color:var(--muted);font-size:15px}
+
+/* SIGNUP */
+.signup-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;margin-top:56px;align-items:start}
+.signup-copy ul{list-style:none;display:flex;flex-direction:column;gap:18px;margin-top:28px}
+.signup-copy li{display:flex;gap:14px;color:var(--muted);font-size:15px}
+.signup-copy li::before{content:"✦";color:var(--brass)}
+.form-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:40px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f-group{margin-bottom:18px}
+.f-group label{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}
+.f-group input,.f-group select,.f-group textarea{
+  width:100%;background:var(--ink);border:1px solid var(--line-strong);border-radius:8px;
+  padding:13px 16px;color:var(--ivory);font-family:'Outfit',sans-serif;font-size:15px;
+  transition:border-color .2s;
+}
+.f-group input:focus,.f-group select:focus,.f-group textarea:focus{outline:none;border-color:var(--brass)}
+.f-group ::placeholder{color:rgba(154,160,168,.55)}
+.form-card .btn{width:100%;padding:15px;font-size:15px;margin-top:8px}
+.form-note{font-size:12.5px;color:var(--muted);margin-top:14px;text-align:center}
+.form-success{
+  display:none;text-align:center;padding:48px 20px;
+}
+.form-success .glyph{font-size:34px;color:var(--brass);display:block;margin-bottom:16px}
+.form-success h3{font-family:'Fraunces',serif;font-style:italic;font-size:26px;margin-bottom:10px}
+.form-success p{color:var(--muted);font-size:15px}
+
+/* FAQ */
+.faq-list{margin-top:56px;border-top:1px solid var(--line);max-width:820px}
+.faq{border-bottom:1px solid var(--line)}
+.faq button{
+  width:100%;background:none;border:none;color:var(--ivory);
+  display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:26px 0;font-size:17px;font-weight:400;text-align:left;font-family:'Outfit',sans-serif;
+}
+.faq button .ic{color:var(--brass);font-size:20px;transition:transform .3s;flex-shrink:0}
+.faq.open button .ic{transform:rotate(45deg)}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq .ans p{color:var(--muted);font-size:15px;padding-bottom:26px;max-width:680px}
+
+/* CTA */
+.final-cta{text-align:center;background:var(--panel);border-top:1px solid var(--line)}
+.final-cta h2{font-size:clamp(32px,5vw,52px);margin-bottom:18px}
+.final-cta p{color:var(--muted);max-width:520px;margin:0 auto 36px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:56px 0 40px}
+.foot-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;flex-wrap:wrap}
+.foot-links{display:flex;gap:28px;flex-wrap:wrap}
+.foot-links a{font-size:13.5px;color:var(--muted);transition:color .2s}
+.foot-links a:hover{color:var(--ivory)}
+.foot-tag{font-size:13px;color:var(--muted);margin-top:10px}
+.foot-legal{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:12px;color:rgba(154,160,168,.7);max-width:820px}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .hero-grid,.calc-grid,.signup-grid{grid-template-columns:1fr;gap:44px}
+  .tier-grid,.steps{grid-template-columns:1fr}
+  .benefit-grid{grid-template-columns:1fr}
+  .nav-links a:not(.btn){display:none}
+  section{padding:76px 0}
+  .hero{padding:72px 0 60px}
+  .hero-stats{flex-wrap:wrap}
+  .hero-stat{border-right:none;padding-right:0;margin-right:24px}
+}
+@media(max-width:560px){
+  .form-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a class="logo" href="#">TRADEFREN<span>·PARTNER</span></a>
+    <div class="nav-links">
+      <a href="#commissions">Commissions</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#apply" class="btn btn-brass btn-nav">Become a partner</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">TradeFren Affiliate Program</span>
+      <h1>Refer once.<br>Earn <em>forever.</em></h1>
+      <p class="lead">Partner with TradeFren and earn up to 55% revenue share on every subscriber you refer — recurring for as long as they stay. Not a one-time bounty. A lifetime income stream.</p>
+      <div class="hero-ctas">
+        <a href="#apply" class="btn btn-brass">Become a partner</a>
+        <a href="#commissions" class="btn btn-ghost">See commission scheme</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">Up to <b>55%</b></div>
+          <div class="lbl">Revenue share</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num"><b>∞</b> Lifetime</div>
+          <div class="lbl">Recurring, forever</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num"><b>90</b>-day</div>
+          <div class="lbl">Cookie window</div>
+        </div>
+      </div>
+    </div>
+    <div class="ledger reveal">
+      <span class="tag">Your share, every billing cycle</span>
+      <div class="big">55%</div>
+      <div class="forever">— forever.</div>
+      <div class="ledger-rows">
+        <div class="ledger-row"><span class="k">Commission type</span><span class="v gold">Recurring rev-share</span></div>
+        <div class="ledger-row"><span class="k">Duration</span><span class="v gold">Subscriber lifetime</span></div>
+        <div class="ledger-row"><span class="k">Payout schedule</span><span class="v">Monthly, NET-15</span></div>
+        <div class="ledger-row"><span class="k">Minimum payout</span><span class="v">$50</span></div>
+        <div class="ledger-row"><span class="k">Tracking</span><span class="v">Real-time dashboard</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- COMMISSIONS -->
+<section class="tiers" id="commissions">
+  <div class="wrap">
+    <span class="eyebrow reveal">Commission Scheme</span>
+    <h2 class="section-title reveal">Revenue share that <em>compounds</em></h2>
+    <p class="section-sub reveal">Your rate grows with your active subscriber base — and every rate is recurring. As long as your referrals stay subscribed, you get paid. Every month. Forever.</p>
+
+    <div class="tier-grid">
+      <div class="tier reveal">
+        <span class="t-name">Starter</span>
+        <div class="t-rate">40%</div>
+        <p class="t-cond">1 – 24 active subscribers</p>
+        <ul>
+          <li>Recurring revenue share, lifetime</li>
+          <li>Personal referral link &amp; coupon</li>
+          <li>Real-time tracking dashboard</li>
+          <li>Marketing asset library</li>
+        </ul>
+      </div>
+      <div class="tier reveal">
+        <span class="t-name">Pro</span>
+        <div class="t-rate">50%</div>
+        <p class="t-cond">25 – 99 active subscribers</p>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Priority partner support</li>
+          <li>Custom landing pages</li>
+          <li>Exclusive promo campaigns</li>
+        </ul>
+      </div>
+      <div class="tier featured reveal">
+        <span class="t-name">Elite</span>
+        <div class="t-rate">55%</div>
+        <p class="t-cond">100+ active subscribers</p>
+        <ul>
+          <li>Everything in Pro</li>
+          <li>Dedicated partner manager</li>
+          <li>Co-branded content &amp; webinars</li>
+          <li>Early access to new products</li>
+        </ul>
+      </div>
+    </div>
+    <p class="tier-note reveal">Rates apply to every active subscriber in your base — <em>not just new ones.</em> Reach Elite and your entire portfolio earns 55%.</p>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calculator">
+  <div class="wrap">
+    <span class="eyebrow reveal">Earnings Calculator</span>
+    <h2 class="section-title reveal">What would <em>your</em> ledger look like?</h2>
+    <div class="calc-grid">
+      <div class="calc-copy reveal">
+        <p>Most affiliate programs pay you once and forget you. TradeFren Partner pays you <b>every single billing cycle</b>, for the entire lifetime of each subscriber.</p>
+        <p>Ten referrals this month keep paying you next month. And the month after. Your income doesn't reset to zero — <b>it stacks.</b></p>
+        <p>Drag the sliders to model your recurring monthly income based on your active subscriber count and the average plan price.</p>
+      </div>
+      <div class="calc-panel reveal">
+        <div class="calc-field">
+          <label>Active subscribers you refer <span class="val" id="subsVal">50</span></label>
+          <input type="range" id="subs" min="1" max="300" value="50" aria-label="Active subscribers">
+        </div>
+        <div class="calc-field">
+          <label>Average plan price / month <span class="val" id="priceVal">$99</span></label>
+          <input type="range" id="price" min="29" max="299" step="10" value="99" aria-label="Average plan price per month">
+        </div>
+        <div class="calc-out">
+          <span class="lbl" id="tierLbl">Pro tier · 50% share</span>
+          <div class="amount" id="payout">$2,475</div>
+          <span class="per">estimated recurring income / month — every month</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="wrap">
+    <span class="eyebrow reveal">How It Works</span>
+    <h2 class="section-title reveal">Three steps. <em>Zero friction.</em></h2>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="s-num">STEP 01</span>
+        <span class="glyph">◈</span>
+        <h3>Apply &amp; get approved</h3>
+        <p>Fill in the application below. We review every partner personally — most applications are approved within 48 hours.</p>
+      </div>
+      <div class="step reveal">
+        <span class="s-num">STEP 02</span>
+        <span class="glyph">◇</span>
+        <h3>Share your link</h3>
+        <p>Get your unique referral link and coupon code. Share it with your audience — content, community, newsletter, anywhere.</p>
+      </div>
+      <div class="step reveal">
+        <span class="s-num">STEP 03</span>
+        <span class="glyph">✦</span>
+        <h3>Earn on repeat</h3>
+        <p>Every time a referral subscribes — and every time they renew — your share lands in your balance. Paid out monthly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="wrap">
+    <span class="eyebrow reveal">Partner Benefits</span>
+    <h2 class="section-title reveal">Built to make you <em>succeed</em></h2>
+    <div class="benefit-grid reveal">
+      <div class="benefit">
+        <h3><span>◈</span> Lifetime recurring commissions</h3>
+        <p>Your share never expires. As long as your referral stays subscribed, you keep earning — month after month, year after year.</p>
+      </div>
+      <div class="benefit">
+        <h3><span>◈</span> 90-day conversion window</h3>
+        <p>Visitors who click your link have 90 days to subscribe and still be attributed to you. Long consideration cycles work in your favor.</p>
+      </div>
+      <div class="benefit">
+        <h3><span>◈</span> Real-time tracking dashboard</h3>
+        <p>Clicks, trials, conversions, churn, balance — everything visible in real time. No black box, no guessing.</p>
+      </div>
+      <div class="benefit">
+        <h3><span>◈</span> Referred-user discount</h3>
+        <p>Everyone you refer receives an exclusive discount on their first subscription. You're not just earning — you're giving value.</p>
+      </div>
+      <div class="benefit">
+        <h3><span>◈</span> High-quality creatives</h3>
+        <p>Banners, videos, copy templates, and performance data — professionally made assets ready to plug into your content.</p>
+      </div>
+      <div class="benefit">
+        <h3><span>◈</span> Timely, reliable payouts</h3>
+        <p>Monthly payouts within 15 days after month-end, via bank transfer, USDT, or PayPal. $50 minimum. No hidden conditions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNUP -->
+<section id="apply">
+  <div class="wrap">
+    <span class="eyebrow reveal">Become a Partner</span>
+    <h2 class="section-title reveal">Apply in under <em>two minutes</em></h2>
+    <div class="signup-grid">
+      <div class="signup-copy reveal">
+        <p class="section-sub">TradeFren is an automated, rule-based trading system built on discipline over instinct. If your audience values consistency over hype, they'll value TradeFren — and you'll earn from every one of them, forever.</p>
+        <ul>
+          <li>Free to join. No fees, no quotas, no exclusivity.</li>
+          <li>Perfect for trading educators, communities, YouTubers, and finance creators.</li>
+          <li>Approval decision within 48 hours.</li>
+        </ul>
+      </div>
+      <div class="form-card reveal">
+        <form id="applyForm" novalidate>
+          <div class="form-row">
+            <div class="f-group">
+              <label for="fname">Full name</label>
+              <input id="fname" type="text" placeholder="Your name" required>
+            </div>
+            <div class="f-group">
+              <label for="femail">Email</label>
+              <input id="femail" type="email" placeholder="you@email.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="f-group">
+              <label for="fcountry">Country</label>
+              <input id="fcountry" type="text" placeholder="Indonesia">
+            </div>
+            <div class="f-group">
+              <label for="fchannel">Primary channel</label>
+              <select id="fchannel">
+                <option>YouTube</option>
+                <option>Instagram / TikTok</option>
+                <option>Telegram / Discord community</option>
+                <option>Blog / Website</option>
+                <option>Newsletter</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="f-group">
+            <label for="flink">Channel / website link</label>
+            <input id="flink" type="url" placeholder="https://">
+          </div>
+          <div class="f-group">
+            <label for="fabout">How will you promote TradeFren?</label>
+            <textarea id="fabout" rows="3" placeholder="Tell us briefly about your audience and plan…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-brass">Submit application</button>
+          <p class="form-note">By applying you agree to the Partner Program Terms. No spam, ever.</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <span class="glyph">✦</span>
+          <h3>Application received.</h3>
+          <p>Thank you. Our partner team will review your application and reply by email within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow reveal">FAQ</span>
+    <h2 class="section-title reveal">Questions, <em>answered.</em></h2>
+    <div class="faq-list reveal">
+      <div class="faq">
+        <button aria-expanded="false">Is the commission really recurring forever?<span class="ic">+</span></button>
+        <div class="ans"><p>Yes. Your revenue share applies to every payment a referred subscriber makes, for as long as they remain subscribed. There is no time cap and no earnings cap.</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">How is my commission tier determined?<span class="ic">+</span></button>
+        <div class="ans"><p>Tiers are based on your number of active (currently paying) subscribers, reviewed monthly: 1–24 earns 40%, 25–99 earns 50%, and 100+ earns 55%. When you level up, the new rate applies to your entire subscriber base — not just new referrals.</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">When and how do I get paid?<span class="ic">+</span></button>
+        <div class="ans"><p>Payouts are processed monthly, within 15 days after the end of each month, once your balance reaches the $50 minimum. Supported methods: bank transfer, USDT, and PayPal.</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">Does it cost anything to join?<span class="ic">+</span></button>
+        <div class="ans"><p>No. The TradeFren Partner Program is completely free to join, with no quotas, no exclusivity requirements, and no penalties for inactivity.</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">How long does attribution last?<span class="ic">+</span></button>
+        <div class="ans"><p>Your referral link uses a 90-day tracking window. Anyone who clicks your link and subscribes within 90 days is permanently attributed to you.</p></div>
+      </div>
+      <div class="faq">
+        <button aria-expanded="false">Who is a good fit for this program?<span class="ic">+</span></button>
+        <div class="ans"><p>Trading educators, finance content creators, community owners (Telegram/Discord), newsletter writers, and anyone with an audience that values disciplined, systematic trading over hype and signals.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="wrap">
+    <h2 class="reveal">Your audience trades.<br>You should <em>earn.</em></h2>
+    <p class="reveal">Join the TradeFren Partner Program today and turn your influence into a recurring income stream — up to 55%, forever.</p>
+    <a href="#apply" class="btn btn-brass reveal">Become a partner</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#">TRADEFREN<span>·PARTNER</span></a>
+        <p class="foot-tag">Discipline Through Automation.</p>
+      </div>
+      <div class="foot-links">
+        <a href="https://tradefren.com" target="_blank" rel="noopener">TradeFren.com</a>
+        <a href="#commissions">Commissions</a>
+        <a href="#apply">Apply</a>
+        <a href="#faq">FAQ</a>
+        <a href="#">Partner Terms</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <p class="foot-legal">© 2026 TradeFren Partner. Trading involves risk. TradeFren does not promise or guarantee profits. Commission rates and program terms are subject to the Partner Program Agreement. Earnings examples shown are illustrations only and do not represent guaranteed income.</p>
+  </div>
+</footer>
+
+<script>
+// Earnings calculator
+const subs = document.getElementById('subs');
+const price = document.getElementById('price');
+const subsVal = document.getElementById('subsVal');
+const priceVal = document.getElementById('priceVal');
+const payout = document.getElementById('payout');
+const tierLbl = document.getElementById('tierLbl');
+
+function rateFor(n){
+  if(n >= 100) return {r:.55, name:'Elite tier · 55% share'};
+  if(n >= 25)  return {r:.50, name:'Pro tier · 50% share'};
+  return {r:.40, name:'Starter tier · 40% share'};
+}
+function paintTrack(el){
+  const pct = ((el.value - el.min) / (el.max - el.min)) * 100;
+  el.style.setProperty('--fill', pct + '%');
+}
+function update(){
+  const n = +subs.value, p = +price.value;
+  const t = rateFor(n);
+  subsVal.textContent = n;
+  priceVal.textContent = '$' + p;
+  tierLbl.textContent = t.name;
+  payout.textContent = '$' + Math.round(n * p * t.r).toLocaleString('en-US');
+  paintTrack(subs); paintTrack(price);
+}
+subs.addEventListener('input', update);
+price.addEventListener('input', update);
+update();
+
+// FAQ accordion
+document.querySelectorAll('.faq button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item = btn.parentElement;
+    const ans = item.querySelector('.ans');
+    const open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+    ans.style.maxHeight = open ? ans.scrollHeight + 'px' : 0;
+  });
+});
+
+// Signup form (demo)
+document.getElementById('applyForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const name = document.getElementById('fname');
+  const email = document.getElementById('femail');
+  if(!name.value.trim() || !email.value.includes('@')){
+    (!name.value.trim() ? name : email).focus();
+    return;
+  }
+  e.target.style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+});
+
+// Scroll reveal
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
